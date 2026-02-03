@@ -1,11 +1,21 @@
-id,word,pos,definition,image,audio,video
-1,hello,n,A phrase used for greeting someone.,./res/hello.png,./res/hello.wav,
-2,world,n,"The earth, together with all of its countries and peoples.",,./res/world.wav,
-3,multimedia,adj,Using more than one medium of expression.,,./res/multimedia.wav,./res/multimedia.mp4
-4,computer,n,An electronic device for storing and processing data.,,,
-5,programming,n,The process of writing computer programs.,,,
-6,language,n,The method of human communication.,,,
-7,education,n,The process of receiving or giving systematic instruction.,,,
-8,instructor,n,A person who teaches something.,,,
-9,student,n,A person who is studying at a school or college.,,,
-10,university,n,An educational institution for higher learning.,,,
+ID,English,Chinese,IPA,Cantonese,POS,Sample Sentence,Picture Description,Image Search Keywords
+1,affect/effect,影响/效果,ɪˈfɛkt/ɪˈfɛkt,jing2 hong2/haau2 gwo2,Verb/Noun,The rain will affect our plans. / The medicine had a positive effect.,Rain clouds vs. medicine bottle with green checkmark,"rain clouds, medicine bottle effect"
+2,then/than,那时/比,ðɛn/ðæn,naa5 si4/bei2,Adverb/Conjunction,"We ate dinner, then watched a movie. / She is taller than her brother.",Timeline arrow vs. height comparison chart,"timeline arrow, height comparison"
+3,compliment/complement,赞美/补充,ˈkɑmpləmɛnt/ˈkɑmpləmɛnt,zoei3 mei6/bou2 cung1,Verb/Noun,He complimented her dress. / Wine complements cheese well.,"Speech bubble with ""Nice!"" vs. wine and cheese pairing","compliment speech bubble, wine cheese pairing"
+4,principal/principle,校长/原则,ˈprɪnsəpəl/ˈprɪnsəpəl,haau6 zoeng2/jyun4 zak1,Noun/Noun,The principal spoke to students. / Honesty is an important principle.,School principal at podium vs. scales of justice,"school principal, justice scales"
+5,desert/dessert,沙漠/甜点,ˈdɛzɚt/dɪˈzɚt,saa1 mak6/tim4 dim2,Noun/Noun,They crossed the desert. / We had ice cream for dessert.,Sandy desert landscape vs. ice cream sundae,"desert landscape, ice cream dessert"
+6,stationary/stationery,静止的/文具,ˈsteɪʃənɛri/ˈsteɪʃənɛri,zing6 zi6 dik1/man4 geoi6,Adjective/Noun,The car remained stationary. / I bought new stationery for school.,"Parked car with ""P"" sign vs. pens and notebooks","parked car, stationery supplies"
+7,breath/breathe,呼吸(名词)/呼吸(动词),brɛθ/brið,fu1 kap1/fu1 kap1,Noun/Verb,Take a deep breath. / It's hard to breathe in thin air.,Lungs diagram vs. person at high altitude,"lungs diagram, mountain breathing"
+8,advice/advise,建议(名词)/建议(动词),ədˈvaɪs/ədˈvaɪz,gin3 ji3/gin3 ji3,Noun/Verb,I need your advice. / I advise you to study more.,"Thought bubble with ""?"" vs. pointing finger to book","advice thought bubble, advising finger"
+9,loose/lose,宽松的/丢失,lus/luz,fun1 sung1 dik1/diu1 sat1,Adjective/Verb,These pants are loose. / Try not to lose your keys.,Baggy pants vs. lost keys with question mark,"loose pants, lost keys"
+10,accept/except,接受/除了,əkˈsɛpt/ɪkˈsɛpt,zip3 sau6/ceoi4 liu5,Verb/Preposition,I accept your apology. / Everyone came except John.,Handshake vs. group photo with one person crossed out,"handshake acceptance, group except one"
+11,capital/capitol,资本/州会,ˈkæpɪtəl/ˈkæpɪtəl,zi1 bun2/zau1 wui6,Noun/Noun,Beijing is the capital of China. / They protested at the state capitol.,Map with star for capital vs. government building,"capital city map, capitol building"
+12,its/it's,它的/它是,ɪts/ɪts,taa1 dik1/taa1 si6,Possessive/Contraction,The dog wagged its tail. / It's raining outside.,"Dog with tail vs. raining cloud with ""it's"" text","dog wagging tail, raining cloud"
+13,your/you're,你的/你是,jʊr/jʊr,nei5 dik1/nei5 si6,Possessive/Contraction,Is this your book? / You're going to be late.,Book with nametag vs. running late clock,"book with name tag, late clock"
+14,their/they're,他们的/他们是,ðeɪr/ðeɪr,taa1 mun4 dik1/taa1 mun4 si6,Possessive/Contraction,Their house is beautiful. / They're coming to the party.,"House with ""theirs"" sign vs. party invitation","house ownership, party group coming"
+15,weather/whether,天气/是否,ˈwɛðər/ˈweðər,tin1 hei3/si6 fau2,Noun/Conjunction,The weather is nice today. / I don't know whether to go.,Sunny/rainy weather icons vs. decision crossroads,"weather icons, decision crossroads"
+16,when/whether,曾经/是否,ˈwɛn/ˈwɛn,tsang4 ging1/si6 fau2,Adverb/Conjunction,When will you arrive? / I'm unsure whether to apply.,Clock with question mark vs. yes/no choice buttons,"clock when, yes no decision"
+17,bear/bare,忍耐/裸露,bɛər/beɪr,jan2 noi6/lou5 lo2,Verb/Adjective,I can't bear the pain. / The wall was bare of decoration.,Person enduring weight vs. empty blank wall,"bear weight pain, bare empty wall"
+18,peace/piece,和平/拼合,piːs/piːs,wo4 ping4/ping3 hap6,Noun/Noun,We hope for world peace. / Can I have a piece of cake?,Peace dove vs. slice of cake,"peace dove, cake slice piece"
+19,site/sight,看见/地点,saɪt/saɪt,hon3 gin3/dei6 dim2,Noun/Noun,This is a good site for camping. / The Grand Canyon is a beautiful sight.,Camping location map vs. beautiful mountain view,"campsite location, beautiful scenery sight"
+20,through/though,穿过/虽然,θru/θroʊ,cyun1 gwo3/seoi4 jin4,Preposition/Conjunction,"We walked through the park. / Though it rained, we had fun.",Path through park vs. rainy day with smile,"walking through park, rain with umbrella smile"

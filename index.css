@@ -1,4 +1,44 @@
 /* CSS reset - Don't modify */
+:root {
+  /* CORE PALETTE - Inspired by Material Design 3 */
+  --primary-1: #6750A4;    /* Deep purple - main identity */
+  --primary-2: #7E69AB;    /* Light purple */
+  --primary-3: #F7F2FA;    /* Ultra light purple tint */
+  
+  /* SEMANTIC COLORS - By word function */
+  --semantic-action: #006A6A;    /* Teal - verbs */
+  --semantic-object: #BA1A1A;    /* Crimson - nouns */
+  --semantic-describe: #7D5260;  /* Mauve - adjectives */
+  --semantic-modify: #006C84;    /* Ocean blue - adverbs */
+  --semantic-connect: #8A5100;   /* Amber - conjunctions */
+  
+  /* LANGUAGE COLORS - Distinctive, accessible */
+  --lang-english: #1E4B7C;       /* Navy blue */
+  --lang-chinese: #B3261E;       /* Chinese red */
+  --lang-cantonese: #633BBC;     /* Royal purple */
+  --lang-ipa: #006874;           /* Deep teal */
+  
+  /* UI STATES */
+  --ui-correct: #2E6B3C;         /* Forest green */
+  --ui-incorrect: #8C1D18;       /* Blood red */
+  --ui-hint: #7C4E29;            /* Copper */
+  --ui-focus: #006A6A;           /* Focus teal */
+  
+  /* NEUTRALS - Sophisticated grays */
+  --neutral-0: #1C1B1F;          /* Near black */
+  --neutral-10: #313033;         /* Dark gray */
+  --neutral-30: #484649;         /* Medium gray */
+  --neutral-60: #939094;         /* Light gray */
+  --neutral-95: #F5EFF7;         /* Off-white */
+  --neutral-99: #FFFBFE;         /* Pure white */
+  
+  /* ACCENTS - Vibrant but controlled */
+  --accent-glow: #D0BCFF;        /* Electric purple */
+  --accent-highlight: #FFD8E4;   /* Soft pink */
+  --accent-warm: #FFDAD6;        /* Peach */
+  --accent-cool: #C9E9FF;        /* Sky blue */
+}
+
 *, *::before, *::after {
 	box-sizing: border-box;
 	margin: 0;
